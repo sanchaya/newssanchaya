@@ -1,0 +1,27 @@
+name: Refresh headlines
+on:
+  schedule:
+    - cron: '17 */2 * * *' # every 2 hours; each run also checks every feed
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [feeds.json] # a new feed shows up right away
+permissions:
+  contents: write
+concurrency: news-json
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/fetch-news.mjs
+      - name: Commit news.json if it changed
+        run: |
+          git diff --quiet news.json && exit 0
+          git config user.name "Om"
+          git config user.email "115216+omshivaprakash@users.noreply.github.com"
+          git commit -q -m "Refresh headlines" news.json
+          git pull --rebase -q && git push

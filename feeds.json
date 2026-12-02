@@ -1,0 +1,140 @@
+[
+ {
+  "name": "ಪ್ರಜಾವಾಣಿ · Prajavani",
+  "url": "https://www.prajavani.net/stories.rss",
+  "site": "https://www.prajavani.net",
+  "tab": "kannada"
+ },
+ {
+  "name": "ವಿಜಯ ಕರ್ನಾಟಕ · Vijay Karnataka",
+  "url": "https://vijaykarnataka.com/sitemap/rssfeed.xml",
+  "site": "https://vijaykarnataka.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಕನ್ನಡಪ್ರಭ · Kannada Prabha",
+  "url": "https://www.kannadaprabha.com/api/v1/collections/top-news.rss",
+  "site": "https://www.kannadaprabha.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ವಿಶ್ವವಾಣಿ · Vishwavani",
+  "url": "https://www.vishwavani.news/feed/",
+  "site": "https://www.vishwavani.news",
+  "tab": "kannada"
+ },
+ {
+  "name": "ವಾರ್ತಾಭಾರತಿ · Varthabharati",
+  "url": "https://www.varthabharati.in/google_feeds.xml",
+  "site": "https://www.varthabharati.in",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಸಂಜೆವಾಣಿ · Sanjevani",
+  "url": "https://sanjevani.com/feed/",
+  "site": "https://sanjevani.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಈ ಸಂಜೆ · Ee Sanje",
+  "url": "https://eesanje.com/feed/",
+  "site": "https://eesanje.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಟಿವಿ9 ಕನ್ನಡ · TV9 Kannada",
+  "url": "https://tv9kannada.com/feed",
+  "site": "https://tv9kannada.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಪಬ್ಲಿಕ್ ಟಿವಿ · Public TV",
+  "url": "https://publictv.in/feed/",
+  "site": "https://publictv.in",
+  "tab": "kannada"
+ },
+ {
+  "name": "ನ್ಯೂಸ್18 ಕನ್ನಡ · News18 Kannada",
+  "url": "https://kannada.news18.com/commonfeeds/v1/kan/rss/latest.xml",
+  "site": "https://kannada.news18.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ · Asianet Suvarna",
+  "url": "https://kannada.asianetnews.com/rss",
+  "site": "https://kannada.asianetnews.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಒನ್ಇಂಡಿಯಾ ಕನ್ನಡ · Oneindia Kannada",
+  "url": "https://kannada.oneindia.com/rss/kannada-news-fb.xml",
+  "site": "https://kannada.oneindia.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಕನ್ನಡ ದುನಿಯಾ · Kannada Dunia",
+  "url": "https://kannadadunia.com/feed/",
+  "site": "https://kannadadunia.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಫಿಲ್ಮಿಬೀಟ್ · ಸಿನಿಮಾ",
+  "url": "https://kannada.filmibeat.com/rss/filmibeat-kannada-fb.xml",
+  "site": "https://kannada.filmibeat.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಮೈಖೇಲ್ · ಕ್ರೀಡೆ",
+  "url": "https://kannada.mykhel.com/rss/mykhel-kannada-fb.xml",
+  "site": "https://kannada.mykhel.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಗಿಜ್‌ಬಾಟ್ · ತಂತ್ರಜ್ಞಾನ",
+  "url": "https://kannada.gizbot.com/rss/gizbot-kannada-fb.xml",
+  "site": "https://kannada.gizbot.com",
+  "tab": "kannada"
+ },
+ {
+  "name": "ಗುಡ್‌ರಿಟರ್ನ್ಸ್ · ವಾಣಿಜ್ಯ",
+  "url": "https://kannada.goodreturns.in/rss/goodreturns-kannada-fb.xml",
+  "site": "https://kannada.goodreturns.in",
+  "tab": "kannada"
+ },
+ {
+  "name": "The Hindu · Karnataka",
+  "url": "https://www.thehindu.com/news/national/karnataka/feeder/default.rss",
+  "site": "https://www.thehindu.com",
+  "tab": "india"
+ },
+ {
+  "name": "The Hindu · India",
+  "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+  "site": "https://www.thehindu.com",
+  "tab": "india"
+ },
+ {
+  "name": "Indian Express · India",
+  "url": "https://indianexpress.com/section/india/feed/",
+  "site": "https://indianexpress.com",
+  "tab": "india"
+ },
+ {
+  "name": "BBC News · World",
+  "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "site": "https://feeds.bbci.co.uk",
+  "tab": "world"
+ },
+ {
+  "name": "Al Jazeera",
+  "url": "https://www.aljazeera.com/xml/rss/all.xml",
+  "site": "https://www.aljazeera.com",
+  "tab": "world"
+ },
+ {
+  "name": "The Guardian · World",
+  "url": "https://www.theguardian.com/world/rss",
+  "site": "https://www.theguardian.com",
+  "tab": "world"
+ }
+]

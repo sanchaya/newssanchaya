@@ -1,0 +1,37 @@
+name: Add a news feed
+description: Suggest a news site's RSS or Atom feed. A bot reads it and adds it to news.sanchaya.net if it works.
+title: "Add feed: "
+labels: ["feed-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only public RSS or Atom feeds from news publishers, please. We show headlines and link to the original article.
+        A bot checks the feed within a few minutes and replies here.
+  - type: input
+    id: name
+    attributes:
+      label: Source name
+      placeholder: "ಪ್ರಜಾವಾಣಿ · Prajavani"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed URL
+      description: The HTTPS address of the RSS or Atom feed (often ends in /feed, .rss or .xml).
+      placeholder: https://example.com/feed
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options: [Kannada news, India news (any language), World news]
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Website
+      description: Optional. The publisher's home page, HTTPS.

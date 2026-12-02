@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಸುದ್ದಿ ಸಂಚಯ - Kannada News Headlines | News Sanchaya</title>
+<meta name="description" content="ಸುದ್ದಿ ಸಂಚಯ - the latest Kannada news headlines from Prajavani, Vijay Karnataka, Kannada Prabha, TV9, Public TV and more in one place, with links to the original stories. Free and open, by Sanchaya.">
+<meta name="author" content="ಸಂಚಯ (Sanchaya)">
+<meta property="og:title" content="ಸುದ್ದಿ ಸಂಚಯ - Kannada News Headlines">
+<meta property="og:description" content="Kannada news headlines from many sources in one place.">
+<meta property="og:image" content="img/android-chrome-192x192.png">
+<meta property="og:locale" content="kn_IN">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#6a3aa0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lattice"></div>
+<div class="wrap">
+
+<header class="hero">
+  <a class="brand" href="https://sanchaya.org" target="_blank" rel="noopener" aria-label="ಸಂಚಯ">
+    <img src="img/sanchaya-logo.png" alt="ಸಂಚಯ logo" class="brand-logo">
+  </a>
+  <div class="eyebrow">ಸುದ್ದಿ ಸಂಚಯ · open news headlines by Sanchaya</div>
+  <h1 class="title">ಸುದ್ದಿ <span class="accent">ಓದಿ</span></h1>
+  <p class="tagline">Kannada headlines from many papers and channels, in one place.</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="active" data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
+  <button data-tab="india" role="tab">ಭಾರತ<span class="en">India</span></button>
+  <button data-tab="world" role="tab">ಜಗತ್ತು<span class="en">World</span></button>
+  <button data-tab="favs" role="tab">ಉಳಿಸಿದವು<span class="en">Saved</span></button>
+</nav>
+
+<div class="card">
+  <div class="toolbar">
+    <input id="filter" type="search" placeholder="ಹುಡುಕಿ · search headlines" aria-label="Search headlines" autocomplete="off">
+    <select id="source" aria-label="Source"></select>
+  </div>
+  <p id="status" class="status" role="status">ಲೋಡ್ ಆಗುತ್ತಿದೆ… loading headlines</p>
+  <ol id="list" class="news"></ol>
+  <button id="more" class="btn more" hidden>ಇನ್ನಷ್ಟು · More</button>
+  <details class="offline">
+    <summary id="srcSummary">ಮೂಲಗಳು · Sources</summary>
+    <ul id="sources"></ul>
+  </details>
+  <p class="add">A news site missing? <a href="https://github.com/sanchaya/newssanchaya/issues/new?template=add-feed.yml" target="_blank" rel="noopener">ಸುದ್ದಿ ಮೂಲ ಸೇರಿಸಿ · Add its feed</a> <span>A bot reads the feed and adds it within minutes.</span></p>
+</div>
+
+</div>
+
+<footer>ಸುದ್ದಿ ಸಂಚಯ · headlines link to the publishers' own pages · sister sites <a href="https://radio.sanchaya.net">ರೇಡಿಯೋ ಸಂಚಯ</a> · <a href="https://tv.sanchaya.net">ಟಿವಿ ಸಂಚಯ</a> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></footer>
+
+<!-- data-cfasync: keep Cloudflare Rocket Loader from rewriting this; it breaks module scripts -->
+<script data-cfasync="false" src="app.js" type="module"></script>
+</body>
+</html>
