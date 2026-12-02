@@ -45,25 +45,29 @@
   "name": "ಟಿವಿ9 ಕನ್ನಡ · TV9 Kannada",
   "url": "https://tv9kannada.com/feed",
   "site": "https://tv9kannada.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "tv": "TV9 Kannada"
  },
  {
   "name": "ಪಬ್ಲಿಕ್ ಟಿವಿ · Public TV",
   "url": "https://publictv.in/feed/",
   "site": "https://publictv.in",
-  "tab": "kannada"
+  "tab": "kannada",
+  "tv": "Public TV"
  },
  {
   "name": "ನ್ಯೂಸ್18 ಕನ್ನಡ · News18 Kannada",
   "url": "https://kannada.news18.com/commonfeeds/v1/kan/rss/latest.xml",
   "site": "https://kannada.news18.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "tv": "News18 Kannada"
  },
  {
   "name": "ಏಷ್ಯಾನೆಟ್ ಸುವರ್ಣ · Asianet Suvarna",
   "url": "https://kannada.asianetnews.com/rss",
   "site": "https://kannada.asianetnews.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "tv": "Suvarna"
  },
  {
   "name": "ಒನ್ಇಂಡಿಯಾ ಕನ್ನಡ · Oneindia Kannada",
@@ -81,25 +85,29 @@
   "name": "ಫಿಲ್ಮಿಬೀಟ್ · ಸಿನಿಮಾ",
   "url": "https://kannada.filmibeat.com/rss/filmibeat-kannada-fb.xml",
   "site": "https://kannada.filmibeat.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "topic": "cinema"
  },
  {
   "name": "ಮೈಖೇಲ್ · ಕ್ರೀಡೆ",
   "url": "https://kannada.mykhel.com/rss/mykhel-kannada-fb.xml",
   "site": "https://kannada.mykhel.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "topic": "sports"
  },
  {
   "name": "ಗಿಜ್‌ಬಾಟ್ · ತಂತ್ರಜ್ಞಾನ",
   "url": "https://kannada.gizbot.com/rss/gizbot-kannada-fb.xml",
   "site": "https://kannada.gizbot.com",
-  "tab": "kannada"
+  "tab": "kannada",
+  "topic": "tech"
  },
  {
   "name": "ಗುಡ್‌ರಿಟರ್ನ್ಸ್ · ವಾಣಿಜ್ಯ",
   "url": "https://kannada.goodreturns.in/rss/goodreturns-kannada-fb.xml",
   "site": "https://kannada.goodreturns.in",
-  "tab": "kannada"
+  "tab": "kannada",
+  "topic": "business"
  },
  {
   "name": "The Hindu · Karnataka",

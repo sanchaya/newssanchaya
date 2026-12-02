@@ -1,6 +1,6 @@
 // Makes the site installable and lets the page shell open offline.
 // Network first, so a new deploy shows up on the next load; the cache is only a fallback.
-const CACHE = 'newssanchaya-v3';
+const CACHE = 'newssanchaya-v4';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'news.json', 'img/sanchaya-logo.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));

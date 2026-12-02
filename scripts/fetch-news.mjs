@@ -3,6 +3,7 @@
 // Each run doubles as the link check: a feed's ok/failed state is listed in news.json `sources`.
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseFeed } from './feeds.mjs';
+import { topic, districtMatcher, topStories } from './enrich.mjs';
 
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'; // some publishers refuse bot-looking agents
 const DAYS = 3, PER_FEED = 40;
@@ -37,11 +38,11 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const got = (await fetchFeed(f.url)).slice(0, PER_FEED);
       if (!got.length) throw new Error('no items');
       items.push(...got.map(i => ({ ...i, s: f.name, tab: f.tab })));
-      sources.push({ name: f.name, tab: f.tab, site: f.site, ok: true, n: got.length });
+      sources.push({ name: f.name, tab: f.tab, site: f.site, ok: true, n: got.length, img: got.filter(i => i.i).length, ...(f.tv && { tv: f.tv }) });
     } catch (e) {
       // a failed feed keeps its last headlines, so a blip does not empty the page
       items.push(...old.items.filter(i => i.s === f.name));
-      sources.push({ name: f.name, tab: f.tab, site: f.site, ok: false, error: e.message });
+      sources.push({ name: f.name, tab: f.tab, site: f.site, ok: false, error: e.message, ...(f.tv && { tv: f.tv }) });
       console.log('fail', f.name, e.message);
     }
   }));
@@ -49,5 +50,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   console.log(`${ok}/${feeds.length} feeds ok`);
   if (!ok) { console.log('Every feed failed; keeping the old news.json'); process.exit(0); }
   sources.sort((a, b) => feeds.findIndex(f => f.name === a.name) - feeds.findIndex(f => f.name === b.name));
-  await writeFile('news.json', JSON.stringify({ updated: new Date().toISOString(), sources, items: merge(items, old.items) }) + '\n');
+  const dist = districtMatcher(JSON.parse(await readFile('districts.json', 'utf8')).districts);
+  const all = merge(items, old.items).map(({ top, ds, ...i }) => {
+    const f = feeds.find(f => f.name === i.s), k = topic(i, f?.topic), d = i.tab === 'kannada' || i.tab === 'india' ? dist(i.t) : [];
+    return { ...i, ...(k && { top: k }), ...(d.length && { ds: d }) };
+  });
+  await writeFile('news.json', JSON.stringify({ updated: new Date().toISOString(), sources, top: topStories(all), items: all }) + '\n');
 }

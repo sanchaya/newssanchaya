@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="lattice"></div>
@@ -32,7 +32,9 @@
 </header>
 
 <nav class="tabs" role="tablist">
-  <button class="active" data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
+  <button class="active" data-tab="top" role="tab" aria-selected="true">ಪ್ರಮುಖ<span class="en">Top stories</span></button>
+  <button data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
+  <button data-tab="district" role="tab">ಜಿಲ್ಲೆ<span class="en">Districts</span></button>
   <button data-tab="india" role="tab">ಭಾರತ<span class="en">India</span></button>
   <button data-tab="world" role="tab">ಜಗತ್ತು<span class="en">World</span></button>
   <button data-tab="favs" role="tab">ಉಳಿಸಿದವು<span class="en">Saved</span></button>
@@ -44,20 +46,25 @@
     <input id="filter" type="search" placeholder="ಹುಡುಕಿ · search headlines" aria-label="Search headlines" autocomplete="off">
     <select id="source" aria-label="Source"></select>
   </div>
+  <div id="topics" class="topics" role="group" aria-label="Topics"></div>
   <p id="status" class="status" role="status">ಲೋಡ್ ಆಗುತ್ತಿದೆ… loading headlines</p>
-  <ol id="list" class="news"></ol>
+  <div class="pane">
+    <div id="map" class="map" hidden></div>
+    <ol id="list" class="news"></ol>
+  </div>
   <nav class="pager" aria-label="Pages">
     <button id="prev" class="btn" title="Previous page (←)">‹ ಹಿಂದೆ</button>
     <span id="range" aria-live="polite"></span>
+    <button id="listen" class="btn" aria-pressed="false" title="Read the headlines aloud">🔊 ಕೇಳಿ</button>
     <button id="next" class="btn" title="Next page (→)">ಮುಂದೆ ›</button>
   </nav>
 </div>
 
 </div>
 
-<footer><a href="https://github.com/sanchaya/newssanchaya/issues/new?template=add-feed.yml" target="_blank" rel="noopener">ಮೂಲ ಸೇರಿಸಿ · Add a feed</a> <span class="extra">· sister sites <a href="https://radio.sanchaya.net">ರೇಡಿಯೋ ಸಂಚಯ</a> · <a href="https://tv.sanchaya.net">ಟಿವಿ ಸಂಚಯ</a> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></span></footer>
+<footer><a href="https://github.com/sanchaya/newssanchaya/issues/new?template=add-feed.yml" target="_blank" rel="noopener">ಮೂಲ ಸೇರಿಸಿ · Add a feed</a> <span class="extra">· sister sites <a href="https://radio.sanchaya.net">ರೇಡಿಯೋ ಸಂಚಯ</a> · <a href="https://tv.sanchaya.net">ಟಿವಿ ಸಂಚಯ</a> · <a href="https://podcast.sanchaya.net">ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ</a> · <a href="https://cinema.sanchaya.net">ಚಿತ್ರ ಸಂಚಯ</a> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></span></footer>
 
 <!-- data-cfasync: keep Cloudflare Rocket Loader from rewriting this; it breaks module scripts -->
-<script data-cfasync="false" src="app.js?v=3" type="module"></script>
+<script data-cfasync="false" src="app.js?v=4" type="module"></script>
 </body>
 </html>

@@ -24,6 +24,11 @@ export function parseFeed(xml) {
     const href = /<link[^>]*rel=["']alternate["'][^>]*href=["']([^"']+)/i.exec(b)?.[1] || /<link[^>]*href=["']([^"']+)/i.exec(b)?.[1];
     const link = httpUrl(text(tag(b, 'link') || '') || decode(href || '')) || httpUrl(text(tag(b, 'guid') || ''));
     const d = new Date(text(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date') || ''));
-    return { t: text(tag(b, 'title')).slice(0, 300), l: link, d: isNaN(d) ? null : d.toISOString() };
+    const img = /<media:(?:content|thumbnail)[^>]*url=["']([^"']+)/i.exec(b)?.[1]
+      || /<enclosure[^>]*url=["']([^"']+\.(?:jpe?g|png|webp|gif)[^"']*)/i.exec(b)?.[1]
+      || /<enclosure[^>]*type=["']image[^>]*url=["']([^"']+)/i.exec(b)?.[1]
+      || /<img[^>]*src=(?:["']|&quot;)([^"'&]+)/i.exec(decode(b.replace(/<!\[CDATA\[|\]\]>/g, '')))?.[1];
+    const i = img && httpUrl(decode(img).replace(/^http:/, 'https:'));
+    return { t: text(tag(b, 'title')).slice(0, 300), l: link, d: isNaN(d) ? null : d.toISOString(), ...(i && { i }) };
   }).filter(i => i.t && i.l);
 }
