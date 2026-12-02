@@ -81,11 +81,51 @@ body{padding-bottom:0;}
 .news a:visited{color:var(--ink-soft);}
 .news .meta{display:block;font-size:12px;color:var(--ink-soft);margin-top:3px;font-family:'JetBrains Mono','Noto Sans Kannada',monospace;}
 .fav{font-size:20px;line-height:1;}
-.btn.more{display:block;margin:16px auto 0;background:var(--hover);color:var(--primary);}
-.offline{margin-top:18px;font-size:13.5px;color:var(--ink-soft);}
-.offline summary{cursor:pointer;font-weight:600;color:var(--ink);}
-.offline ul{columns:2 240px;padding-left:18px;}
-.offline a{color:var(--primary);}
-.add{margin:16px 0 0;font-size:14px;}
-.add a{color:var(--primary);font-weight:600;}
-.add span{font-size:12px;color:var(--ink-soft);}
+
+/* One screen, no page scroll: header, tabs and pager stay put; the list shows what fits. */
+html,body{height:100%;}
+body{height:100dvh;display:flex;flex-direction:column;overflow:hidden;}
+.wrap{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;padding-bottom:12px;}
+header.hero{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0;}
+.brand{margin:0;}
+.brand-logo{height:40px;}
+header.hero .eyebrow{order:3;flex-basis:100%;margin:0;}
+h1.title{font-size:30px;}
+nav.tabs{margin-bottom:12px;flex-wrap:nowrap;overflow-x:auto;}
+nav.tabs button{flex:0 0 auto;}
+.card{flex:1;min-height:0;display:flex;flex-direction:column;padding:14px 18px;}
+.news{flex:1;min-height:0;overflow:auto;} /* auto only as a fallback when one headline is taller than the space */
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;border-top:1px solid var(--line);}
+.pager .btn{background:var(--hover);color:var(--primary);min-height:44px;font-family:inherit;}
+.pager .btn:disabled{opacity:.4;cursor:default;}
+.pager .btn:focus-visible,nav.tabs button:focus-visible,.fav:focus-visible,.news a:focus-visible{outline:3px solid var(--primary);outline-offset:2px;}
+#range{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--ink-soft);}
+footer{padding:6px 16px 10px;}
+[hidden]{display:none !important;}
+@media (max-width:640px){
+  header.hero{padding:8px 0;gap:10px;}
+  header.hero .eyebrow{display:none;}
+  .brand-logo{height:32px;}
+  h1.title{font-size:24px;}
+  .card{padding:10px 12px;border-radius:12px;}
+  .news li{padding:9px 2px;}
+  .news a{font-size:15px;}
+  nav.tabs{gap:0;margin-bottom:8px;}
+  nav.tabs button{padding:8px 10px;font-size:14px;}
+  nav.tabs button .en{display:none;}
+  .toolbar{flex-wrap:nowrap;margin-bottom:4px;}
+  .toolbar input{flex:1 1 0;min-width:0;}
+  .toolbar select{flex:0 1 40%;min-width:0;}
+  .status{margin:2px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  footer .extra{display:none;}
+}
+/* Very short screens or big zoom: let the page scroll rather than hide anything. */
+@media (max-height:480px){
+  body{height:auto;overflow:auto;}
+  .news{flex:none;height:70vh;}
+}
+.news a{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.news .meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media (min-width:900px){
+  .news{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));column-gap:24px;align-content:start;}
+}
