@@ -1,5 +1,7 @@
 # ಸುದ್ದಿ ಸಂಚಯ · News Sanchaya
 
+[![News Sanchaya](img/og.png)](https://news.sanchaya.net)
+
 Kannada news headlines from many papers and channels in one place, then India and the world. Live at https://news.sanchaya.net (GitHub Pages; no backend). Sister site of [ರೇಡಿಯೋ ಸಂಚಯ](https://radio.sanchaya.net) and [ಟಿವಿ ಸಂಚಯ](https://tv.sanchaya.net).
 
 - **ಕನ್ನಡ** – Prajavani, Vijay Karnataka, Kannada Prabha, Vishwavani, TV9, Public TV, News18, Asianet Suvarna and more, plus cinema, sports, tech and business
